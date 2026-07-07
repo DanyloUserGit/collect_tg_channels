@@ -1,0 +1,19 @@
+{
+  "name": "telegram-channel-collector",
+  "version": "1.0.0",
+  "description": "Collects Telegram channels matching criteria into Google Sheets, resumable.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "login": "node scripts/login.js"
+  },
+  "dependencies": {
+    "telegram": "^2.22.2",
+    "googleapis": "^140.0.1",
+    "franc-min": "^6.2.0",
+    "dotenv": "^16.4.5",
+    "input": "^1.0.1",
+    "fs-extra": "^11.2.0"
+  }
+}
