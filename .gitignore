@@ -4,3 +4,4 @@
 # local data and secrets (never commit)
 data/*-*.json
 *service-account*.json
+!.env.example
