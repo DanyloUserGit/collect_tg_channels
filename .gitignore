@@ -1,2 +1,6 @@
 /node_modules
 .env*
+
+# local data and secrets (never commit)
+data/*-*.json
+*service-account*.json
